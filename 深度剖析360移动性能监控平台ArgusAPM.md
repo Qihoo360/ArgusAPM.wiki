@@ -2,7 +2,7 @@
 
 
 
-![ArgusAPM](E:\开源\ArgusAPM.jpeg)
+![ArgusAPM](https://github.com/Qihoo360/ArgusAPM/blob/master/doc/img/readme/ArgusAPM.jpeg)
 
 
 
@@ -18,7 +18,7 @@ ArgusAPM是360手机卫士基于Java和Kotlin开发的一套移动性能监控�
 
 首先，让我们来看一下整体架构是如何设计的，如下图：
 
-![](E:\开源\ArgusAPM架构图.png)
+![](https://raw.githubusercontent.com/Qihoo360/ArgusAPM/master/doc/img/readme/ArgusAPM架构图.png)
 
 从图中我们知晓，整体架构总共分为两部分，分别为左边的蓝色部分，代表性能采集的具体实现；右边的绿色部分，代表辅助功能插件，APP在接入ArgusAPM的时候只接入插件即可，因为我们已经将性能采集模块作为依赖库配置到了插件里面。下面我们针对这两部分做分别的介绍：
 
@@ -28,7 +28,7 @@ ArgusAPM是360手机卫士基于Java和Kotlin开发的一套移动性能监控�
 
 我们知道，任何一个SDK基本上都会对外暴露一个入口，通过入口，我们可以做一些个性化配置，而我们的ArgusAPM遵循同样的规则，入口则是Client类。
 
-![](E:\开源\ArgusAPM详细设计图.png)
+![](https://raw.githubusercontent.com/Qihoo360/ArgusAPM/master/doc/img/readme/ArgusAPM详细设计图.png)
 
 在讲解这块之前，我先提一些问题，通过这些问题我们再逐步的去深入了解ArgusAPM，最终去窥探整个APM的完整面貌。
 
@@ -59,7 +59,7 @@ ArgusAPM是360手机卫士基于Java和Kotlin开发的一套移动性能监控�
 
 2. 通过Gradle插件来管理依赖库，使用户接入ArgusAPM更简单。
 
-   ![](E:\开源\Gradle_APM.png)
+   ![](https://raw.githubusercontent.com/Qihoo360/ArgusAPM/master/doc/img/readme/Gradle_APM.png)
 
 最终，我们在接入ArgusAPM的时候，只需要简单的应用插件即可，而不需要再单独的去依赖各个aar文件。
 
@@ -80,7 +80,7 @@ ArgusAPM是360手机卫士基于Java和Kotlin开发的一套移动性能监控�
 
 如果大家对上面所列的知识点有所了解了，就能大概的猜出来我们是如何进行代码织入的。关于AOP编程，业界的实现方式也是比较多的，我们选取了AspectJ来实现我们想要的切入功能。说到切入，无非就是对AspectJ编译器有个比较深入的了解，然后通过配置AspectJ编译器的参数来实现对代码的切入功能，那么又是何时切入的呢？没错，就是在JavaC编译之后，Dex之前进行的操作，这个时机的Hook点，就是我们需要了解的Transform，通过Transform我们能够做很多的操作，例如我代码织入的时候是否支持增量编译，所要织入代码的作用域是哪些等。可又为什么需要了解Variants呢？这是因为如果有的项目配置了buildTypes和productFlavors，就会同时生成多个变体的apk或者aar，如果我们的项目不做相应的处理，那么最终生成的多个变体apk或者aar就不会都完全包含我们ArgusAPM的所有功能，最起码AOP相关的功能就会缺少。说了这么多，我们来看看这块功能的具体实现：
 
-![](E:\开源\AJC织入.png)
+![](https://raw.githubusercontent.com/Qihoo360/ArgusAPM/master/doc/img/readme/AJC织入.png)
 
 首先，我们自定义AspectJTransform并继承Transform抽象类，然后重写里面的方法，并实现相应的业务逻辑。考虑到插件的工作效率，我们实现了对插件的增量编译和并发编译，只要项目依赖的jar包越多，我们AspectJ织入的速度也会越快。在此，我们引入了一个切割的概念，我们通过对系统的所有class文件进行切割分组，并分别存放在aspectjs、include_dir、excluede_dir三个目录下。其中aspectjs目录下存放的是我们做AOP切入时的切面文件，include_dir目录下存放的是需要切入的文件，exclude_dir目录下存放的是不参与aspectj的织入，直接跳过即可。
 
@@ -149,9 +149,9 @@ ArgusAPM目前已经在360公司内部得到广泛的应用，而且已经在Git
 
 **开源地址**
 
-
+[https://github.com/Qihoo360/ArgusAPM](https://github.com/Qihoo360/ArgusAPM)
 
 **官方QQ群**
 
-![](E:\开源\qrcode_1542008553175.jpg)
+![](https://raw.githubusercontent.com/Qihoo360/ArgusAPM/master/doc/img/readme/qrcode_1542008553175.jpg)
 
