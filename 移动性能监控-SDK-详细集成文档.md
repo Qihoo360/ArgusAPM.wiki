@@ -159,11 +159,11 @@ Client.startWork();
 
 > 注意：
 >
-> 1. apmid(appkey)名称必须保证唯一性，由Argus APM统一分配，请勿随意填写。
+> * apmid(appkey)名称必须保证唯一性，由Argus APM统一分配，请勿随意填写。
 >
 >    申请地址：https://dc.360.cn/product/apm
 >
-> 2. 上面的初始化只是针对单进程的APP，若是多进程请参考详细接入文档。
+
 
  
 
