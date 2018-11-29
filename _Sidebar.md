@@ -5,7 +5,7 @@
 ### [[平台接入]]
 * [平台介绍](https://github.com/Qihoo360/ArgusAPM/wiki/%E5%B9%B3%E5%8F%B0%E4%BB%8B%E7%BB%8D)
 * [三分钟快速接入](https://github.com/Qihoo360/ArgusAPM/wiki/%E4%B8%89%E5%88%86%E9%92%9F%E5%BF%AB%E9%80%9F%E6%8E%A5%E5%85%A5)
-* [移动性能监控 SDK 详细集成文档](https://github.com/Qihoo360/ArgusAPM/wiki/%E7%A7%BB%E5%8A%A8%E6%80%A7%E8%83%BD%E7%9B%91%E6%8E%A7-SDK-%E8%AF%A6%E7%BB%86%E9%9B%86%E6%88%90%E6%96%87%E6%A1%A3)
+* [详细集成文档](https://github.com/Qihoo360/ArgusAPM/wiki/%E7%A7%BB%E5%8A%A8%E6%80%A7%E8%83%BD%E7%9B%91%E6%8E%A7-SDK-%E8%AF%A6%E7%BB%86%E9%9B%86%E6%88%90%E6%96%87%E6%A1%A3)
 
 * [示例代码](https://github.com/Qihoo360/ArgusAPM/tree/master/argus-apm/argus-apm-sample)
 
