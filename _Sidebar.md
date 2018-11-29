@@ -1,6 +1,6 @@
 ### [[概述]]
 * [ArgusAPM简介](https://github.com/Qihoo360/ArgusAPM/wiki)
-
+* [名词解释](https://github.com/Qihoo360/ArgusAPM/wiki/%E5%90%8D%E8%AF%8D%E8%A7%A3%E9%87%8A)
 * [FAQ](https://github.com/Qihoo360/ArgusAPM/wiki/FAQ)
 ### [[平台接入]]
 * [平台介绍](https://github.com/Qihoo360/ArgusAPM/wiki/%E5%B9%B3%E5%8F%B0%E4%BB%8B%E7%BB%8D)
