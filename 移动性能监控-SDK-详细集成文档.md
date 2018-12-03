@@ -173,7 +173,7 @@ Client.startWork();
 
 接入完毕，运行应用，如果看到以下log，说明接入成功:
 
-![](E:\开源\apm启动成功.PNG)
+![](https://github.com/Qihoo360/ArgusAPM/blob/master/doc/img/readme/apm启动成功.PNG)
 
 **六. 混淆相关**
 
