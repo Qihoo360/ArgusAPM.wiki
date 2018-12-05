@@ -8,4 +8,4 @@ ArgusAPM性能监控平台包含了云规则平台（ArgusAPM配置文件）、�
 
 ## DC平台介绍 ##
 
-DC平台（https://dc.360.cn/）是ArgusAPM性能数据的web端展示平台，提供了性能数据的分析结果的展示，用于可视化查找APP性能问题。
+[DC平台](https://dc.360.cn/)是ArgusAPM性能数据的web端展示平台，提供了性能数据的分析结果的展示，用于可视化查找APP性能问题。
