@@ -97,6 +97,10 @@ data/data/xxx_package_name/databases/apm.db
 
     `moduleDependencies ':argus-apm-main',':argus-apm-aop',':argus-apm-okhttp'`
 
+**第三步：** 删除argus-apm-main模块下的libs目录下的两个jar包；
+
+**第四步：** 重新Rebuild即可。
+
 其他的模块不需要再设置，源码里面已经通过依赖配置过了；只要配置moduleDependencies 这个属性，在编译的时候就会使用本地的源码进行编译，而不会在使用JCenter仓库上面的依赖库进行编译了。
 
 其他的操作都和详细文档接入方式一样，不需要做特殊处理。
