@@ -87,4 +87,21 @@ data/data/xxx_package_name/databases/apm.db
 
 **注意：不要在这些版本前面加V或者其他的字符。**
 
+**10. 如果想要通过ArgusAPM源码的方式进行接入，请按照如下方式：**
+
+> 注意：如果采用源码的方式，那么云规则的下发和数据的上传都是argus-apm-cloud-dummy-impl模块下的**假实现**，需要开发者自行修改，从而对接自己的服务器。
+
+**第一步：** 将project下的build.gradle里面的扩展属性ArgusAPM_Release更改为false；
+
+**第二步：** 配置argusapm.gradle文件里面的moduleDependencies字段为：
+
+    `moduleDependencies ':argus-apm-main',':argus-apm-aop',':argus-apm-okhttp'`
+
+其他的模块不需要再设置，源码里面已经通过依赖配置过了；只要配置moduleDependencies 这个属性，在编译的时候就会使用本地的源码进行编译，而不会在使用JCenter仓库上面的依赖库进行编译了。
+
+其他的操作都和详细文档接入方式一样，不需要做特殊处理。
+
+
+
+
 
