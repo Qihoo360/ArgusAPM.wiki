@@ -105,7 +105,20 @@ data/data/xxx_package_name/databases/apm.db
 
 其他的操作都和详细文档接入方式一样，不需要做特殊处理。
 
+**11. 如何进行数据上报？**
 
+具体上传步骤：
+* 打开APP，WIFI下断网并重新连接WiFi；
+* 查看Logcat日志
 
+如果想要查看上报是否成功Log日志的话，可以在Logcat里面输入argus_apm:
+如果显示如下日志，则表示上传成功：
 
+D/argus_apm: ❖ com.apm.application/UploadManager  ❖  begin uploadData 
+
+D/argus_apm: ❖ com.apm.application/UploadManager  ❖  upload.state.c 53ed260e 1
+
+D/argus_apm: ❖ com.apm.application/UploadManager  ❖  upload.state 53ed260e 1
+
+**注意：着重看后两行的最后一个字符是不是1，如果是1则表示上传成功，否则表示上传失败。**
 
