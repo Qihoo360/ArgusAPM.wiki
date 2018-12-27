@@ -125,8 +125,11 @@ D/argus_apm: ❖ com.apm.application/UploadManager  ❖  upload.state 53ed260e 1
 **12. 如果APP在接入的过程中，遇到一些未知的错误，建议如下：**
 
 第一步：将`classpath 'com.qihoo360.argusapm:argus-apm-gradle:2.0.1.1007'`删除；
+
 第二步：删除apply plugin: 'argusapm'
+
 第三步：在APP的build.gradle脚本里添加依赖：
+
 api 'com.qihoo360.argusapm:argus-apm-main:2.0.1.1007'
 
 其他都和插件接入方式一样，这样就可以先不采集AOP相关的一些点，例如网络、WebView等。
