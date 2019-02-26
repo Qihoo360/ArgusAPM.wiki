@@ -161,7 +161,7 @@ Client.startWork();
 >
 > * apmid(appkey)名称必须保证唯一性，由Argus APM统一分配，请勿随意填写。
 >
->    申请地址：https://dc.360.cn/product/apm
+>    申请地址：现已停止对外接入服务，详情请查看首页公告！
 >
 
 
