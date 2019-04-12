@@ -14,7 +14,7 @@ buildscript {
 	
     dependencies {
         classpath 'com.android.tools.build:gradle:2.2.3'
-	classpath 'com.qihoo360.argusapm:argus-apm-gradle:2.0.1.1007'
+	classpath 'com.qihoo360.argusapm:argus-apm-gradle-asm:3.0.1.1001'
     }
 }
 
